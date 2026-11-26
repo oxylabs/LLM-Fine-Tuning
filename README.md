@@ -1,7 +1,7 @@
 # LLM Fine-Tuning
-[![Oxylabs LLM fine-tuning](https://github.com/oxylabs/LLM-Fine-Tuning/blob/main/LLM%20Fine-Tuning%20GitHub%20repository%20banner.png)](https://oxylabs.io/products/scraper-api/webs?utm_content=oxylabs-web-scraper-api&groupid=877)
+[![Oxylabs LLM fine-tuning](https://github.com/oxylabs/LLM-Fine-Tuning/blob/main/LLM%20Fine-Tuning%20GitHub%20repository%20banner.png)](https://oxylabs.io/products/scraper-api/webs?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877)
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -219,7 +219,7 @@ In short: this is a fine-tuning pipeline that uses a scraper for its dataset, ra
 This LLM fine-tuning pipeline pairs an Amazon scraper with a trained model. If you are looking to connect Oxylabs products to AI coding assistants or AI agents more broadly, rather than fine-tuning a model yourself, these related repositories are built for that:
 
 * [Oxylabs Agent Skills](https://github.com/oxylabs/agent-skills) – ready-made `skills.md` instructions that teach AI coding agents how to configure and call Oxylabs products, including the Web Scraper API, without guessing parameters.
-* [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) – an MCP server that exposes Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web) and [AI Studio](https://aistudio.oxylabs.io/) tools (including Amazon-specific scrapers) so AI models and agents can call them directly.
+* [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) – an MCP server that exposes Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) and [AI Studio](https://aistudio.oxylabs.io/) tools (including Amazon-specific scrapers) so AI models and agents can call them directly.
 
 ## Learn more
 
