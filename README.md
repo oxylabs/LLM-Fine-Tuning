@@ -60,7 +60,7 @@ The result is a small, specialized model rather than a general-purpose one: it's
 ## Requirements
 
 - Python 3.10+
-- Oxylabs Web Scraper API credentials (Free Trial available)
+- Oxylabs Web Scraper API credentials
 - A GPU for training. Free option: Kaggle with 2× T4.
 
 ## Setup
@@ -94,7 +94,7 @@ OXYLABS_PASSWORD="your_password"
 ```
 
 > [!TIP]
-> **No credentials yet?** Web Scraper API has a free trial and no credit card is required. Create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/).
+> **No credentials yet?** Create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 ### Step 1 — Try a single Amazon scraper request
 
@@ -128,7 +128,7 @@ python scraper.py
 Writes `dataset.jsonl`. Around 10,000 products in about 5 minutes.
 
 > [!WARNING]
-> Limited to up to 2,000 requests with a free API trial.
+> Request volume depends on your subscription plan.
 
 Stop the script anytime. Run it again and it continues where it left off.
 
