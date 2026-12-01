@@ -94,7 +94,7 @@ OXYLABS_PASSWORD="your_password"
 ```
 
 > [!TIP]
-> **No credentials yet?** Create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+> **No credentials yet?** Create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 ### Step 1 — Try a single Amazon scraper request
 
@@ -219,16 +219,16 @@ In short: this is a fine-tuning pipeline that uses a scraper for its dataset, ra
 This LLM fine-tuning pipeline pairs an Amazon scraper with a trained model. If you are looking to connect Oxylabs products to AI coding assistants or AI agents more broadly, rather than fine-tuning a model yourself, these related repositories are built for that:
 
 * [Oxylabs Agent Skills](https://github.com/oxylabs/agent-skills) – ready-made `skills.md` instructions that teach AI coding agents how to configure and call Oxylabs products, including the Web Scraper API, without guessing parameters.
-* [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) – an MCP server that exposes Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) and [AI Studio](https://aistudio.oxylabs.io/) tools (including Amazon-specific scrapers) so AI models and agents can call them directly.
+* [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) – an MCP server that exposes Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) and [AI Studio](https://aistudio.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) tools (including Amazon-specific scrapers) so AI models and agents can call them directly.
 
 ## Learn more
 
 - [Web Scraper API documentation](https://developers.oxylabs.io/scraper-apis/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) — full reference for the parameters used by the Amazon scraper in this repository.
-- [Oxylabs dashboard](https://dashboard.oxylabs.io/) — create an account and get Web Scraper API credentials.
+- [Oxylabs dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877) — create an account and get Web Scraper API credentials.
 - [Qwen3-1.7B-Base model card](https://huggingface.co/Qwen/Qwen3-1.7B-Base) — details on the base model fine-tuned in this repo.
 - [PEFT / LoRA documentation](https://huggingface.co/docs/peft/index) — background on the LoRA method used for fine-tuning.
 - [Kaggle notebooks documentation](https://www.kaggle.com/docs/notebooks) — for running the fine-tuning step on free GPUs.
 
 ## Contact us
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&groupid=877). For enterprise inquiries, contact your dedicated account manager.
