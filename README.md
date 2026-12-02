@@ -1,5 +1,5 @@
 # LLM Fine-Tuning
-[![Oxylabs LLM fine-tuning](https://github.com/oxylabs/LLM-Fine-Tuning/blob/main/LLM%20Fine-Tuning%20GitHub%20repository%20banner.png)](https://oxylabs.io/products/scraper-api/webs?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877)
+[![Oxylabs LLM fine-tuning](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/155-LLM-Fine-Tuning.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=llm-fine-tuning&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
